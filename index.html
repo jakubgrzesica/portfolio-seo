@@ -1,2 +1,178 @@
-<h1>Jakub Grzesica - Portfolio</h1>
-<p>Strona w budowie.</p>
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Student Informatyki - Portfolio | Jakub Grzesica</title>
+    <meta name="description" content="Portfolio Jakuba Grzesicy, studenta informatyki. Zobacz moje projekty w PHP, MySQL, Python i C++. Twórca autorskich gier webowych i systemów blogowych.">
+    
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --accent-color: #3498db;
+            --bg-color: #f4f4f4;
+            --text-color: #333;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+        }
+        header {
+            background: var(--primary-color);
+            color: #fff;
+            padding: 2rem 0;
+            text-align: center;
+        }
+        /* H1 - Najważniejszy nagłówek dla Google */
+        h1 {
+            margin: 0;
+            font-size: 2.5rem;
+        }
+        .subtitle {
+            font-size: 1.2rem;
+            color: #bdc3c7;
+        }
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 0 20px;
+        }
+        /* Sekcje H2 - Słowa kluczowe */
+        section {
+            padding: 2rem 0;
+            background: #fff;
+            margin: 1rem 0;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        h2 {
+            text-align: center;
+            color: var(--primary-color);
+            border-bottom: 2px solid var(--accent-color);
+            display: inline-block;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+            /* Centrowanie linii pod tekstem */
+            position: relative;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+        .skills-grid {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+        .skill-tag {
+            background: var(--accent-color);
+            color: #fff;
+            padding: 10px 20px;
+            border-radius: 20px;
+            font-weight: bold;
+        }
+        .project-card {
+            border: 1px solid #ddd;
+            padding: 20px;
+            border-radius: 5px;
+            background: #f9f9f9;
+        }
+        .project-card h3 {
+            color: var(--primary-color);
+        }
+        .btn {
+            display: inline-block;
+            background: var(--accent-color);
+            color: #fff;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 10px;
+        }
+        .btn:hover {
+            background: #2980b9;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: var(--primary-color);
+            color: #fff;
+            margin-top: 20px;
+        }
+        footer a { color: var(--accent-color); }
+        
+        /* Responsywność dla Mobile SEO */
+        @media (max-width: 768px) {
+            h1 { font-size: 1.8rem; }
+            .container { padding: 0 10px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>Jakub Grzesica</h1>
+            <p class="subtitle">Student Informatyki - Portfolio Developer</p>
+        </div>
+    </header>
+
+    <div class="container">
+        <section id="o-mnie">
+            <h2>O mnie i moich umiejętnościach</h2>
+            <p style="text-align: center; max-width: 800px; margin: auto;">
+                Jestem studentem informatyki pasjonującym się programowaniem backendowym i frontendowym. 
+                W moich projektach stawiam na wydajność, czysty kod i autorskie rozwiązania bez zbędnych zależności.
+            </p>
+            <div class="skills-grid" style="margin-top: 30px;">
+                <span class="skill-tag">PHP</span>
+                <span class="skill-tag">MySQL</span>
+                <span class="skill-tag">JavaScript / AJAX</span>
+                <span class="skill-tag">Python</span>
+                <span class="skill-tag">C++</span>
+                <span class="skill-tag">HTML5 & CSS3</span>
+            </div>
+        </section>
+
+        <section id="projekty">
+            <h2>Moje Projekty</h2>
+            
+            <div class="project-card">
+                <h3>Autorski System Blogowy (PHP/MySQL)</h3>
+                <p>
+                    <strong>Opis techniczny:</strong> Stworzyłem kompleksowy system blogowy oparty o czysty <strong>PHP i MySQL</strong>, rezygnując z gotowych frameworków w celu głębszego zrozumienia architektury webowej.
+                </p>
+                <p>
+                    <strong>Kluczowe funkcjonalności:</strong>
+                    <ul>
+                        <li>Dedykowany <strong>panel administratora</strong> do zarządzania treścią.</li>
+                        <li>Dynamiczne ładowanie postów i treści przy użyciu <strong>AJAX</strong> (bez przeładowania strony).</li>
+                        <li>Zintegrowane gry przeglądarkowe napisane w JavaScript, takie jak <strong>Snake</strong> i <strong>Oczko</strong>.</li>
+                        <li>Autorski system rejestracji i logowania użytkowników.</li>
+                    </ul>
+                </p>
+                <a href="https://github.com/jakubgrzesica" class="btn" target="_blank" rel="nofollow">Zobacz kod na GitHub</a>
+            </div>
+        </section>
+
+        <section id="kontakt">
+            <h2>Kontakt</h2>
+            <p style="text-align: center;">
+                Szukasz programisty do projektu? Zapraszam do kontaktu poprzez mój profil na GitHub.
+            </p>
+            <div style="text-align: center;">
+                <a href="https://github.com/jakubgrzesica" class="btn">Mój GitHub: jakubgrzesica</a>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Jakub Grzesica - Student Informatyki Portfolio. Wszelkie prawa zastrzeżone.</p>
+    </footer>
+
+</body>
+</html>
