@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jakubgrzesica.github.io/portfolio-seo/sitemap.xml
